@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "FlipFlop",
+    "slug": "FlipFlop",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.satishsingh.FlipFlop"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a3732013-2416-47a6-9001-753702161b54"
+      }
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}

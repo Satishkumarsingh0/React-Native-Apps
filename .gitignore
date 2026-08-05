@@ -87,3 +87,5 @@ eas-build/
 # Uncomment these if you don't want to commit generated native code
 # android/
 # ios/
+
+.claude/
